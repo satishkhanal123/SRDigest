@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T13:50:25.005Z",
+  "generatedAt": "2026-11-29T13:55:48.414Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Pun",
+    "category": "Misc",
     "type": "twopart",
-    "setup": "Two guys walked into a bar.",
-    "delivery": "The third guy ducked.",
+    "setup": "What's the difference between a hot potato and a flying pig?",
+    "delivery": "One's a heated yam, the other's a yeeted ham.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 167,
+    "id": 140,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 172,
-      "advice": "If it still itches after a week, go to the doctors."
+      "id": 117,
+      "advice": "A common regret in life is wishing one hadn't worked so hard."
     }
   },
   "health": {
