@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T13:55:48.414Z",
+  "generatedAt": "2026-11-30T16:30:12.099Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Misc",
+    "category": "Christmas",
     "type": "twopart",
-    "setup": "What's the difference between a hot potato and a flying pig?",
-    "delivery": "One's a heated yam, the other's a yeeted ham.",
+    "setup": "Whats the Grinchs least favorite band?",
+    "delivery": "The Who.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 140,
     "safe": true,
+    "id": 292,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 117,
-      "advice": "A common regret in life is wishing one hadn't worked so hard."
+      "id": 81,
+      "advice": "Age is of no importance, unless you are a cheese."
     }
   },
   "health": {
