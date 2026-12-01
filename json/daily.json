@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T16:30:12.099Z",
+  "generatedAt": "2026-12-01T23:25:09.329Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Christmas",
+    "category": "Programming",
     "type": "twopart",
-    "setup": "Whats the Grinchs least favorite band?",
-    "delivery": "The Who.",
+    "setup": "What is a dying programmer's last program?",
+    "delivery": "Goodbye, world!",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
+    "id": 55,
     "safe": true,
-    "id": 292,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 81,
-      "advice": "Age is of no importance, unless you are a cheese."
+      "id": 16,
+      "advice": "It's unlucky to be superstitious."
     }
   },
   "health": {
