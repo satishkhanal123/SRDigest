@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-03T04:33:09.302Z",
+  "generatedAt": "2026-12-04T05:42:14.082Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Programming",
-    "type": "single",
-    "joke": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+    "category": "Misc",
+    "type": "twopart",
+    "setup": "My mother said, \"You won't amount to anything because you always procrastinate.\"",
+    "delivery": "I said, \"Oh yeah... Just you wait.\"",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -14,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 33,
+    "id": 93,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 72,
-      "advice": "Don't eat anything your grandparents wouldn't recognise as food."
+      "id": 25,
+      "advice": "Never buy cheap cling film."
     }
   },
   "health": {
