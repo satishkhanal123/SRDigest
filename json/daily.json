@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T05:42:14.082Z",
+  "generatedAt": "2026-12-05T13:58:24.560Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Misc",
+    "category": "Pun",
     "type": "twopart",
-    "setup": "My mother said, \"You won't amount to anything because you always procrastinate.\"",
-    "delivery": "I said, \"Oh yeah... Just you wait.\"",
+    "setup": "Do you know what killed the man who had a two ton pumpkin fall on him?",
+    "delivery": "He was squashed.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 93,
     "safe": true,
+    "id": 311,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 25,
-      "advice": "Never buy cheap cling film."
+      "id": 168,
+      "advice": "Do a bit more for your friends."
     }
   },
   "health": {
