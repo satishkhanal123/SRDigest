@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-05T13:58:24.560Z",
+  "generatedAt": "2026-12-06T14:08:53.142Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Pun",
-    "type": "twopart",
-    "setup": "Do you know what killed the man who had a two ton pumpkin fall on him?",
-    "delivery": "He was squashed.",
+    "category": "Misc",
+    "type": "single",
+    "joke": "If you're here for the yodeling lesson, please form an orderly orderly orderly queue.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +14,14 @@
       "sexist": false,
       "explicit": false
     },
+    "id": 138,
     "safe": true,
-    "id": 311,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 168,
-      "advice": "Do a bit more for your friends."
+      "id": 29,
+      "advice": "As you get older, learn never to trust a fart."
     }
   },
   "health": {
