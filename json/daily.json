@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-06T14:08:53.142Z",
+  "generatedAt": "2026-12-07T16:36:34.193Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Misc",
-    "type": "single",
-    "joke": "If you're here for the yodeling lesson, please form an orderly orderly orderly queue.",
+    "category": "Programming",
+    "type": "twopart",
+    "setup": "How did you make your friend rage?",
+    "delivery": "I implemented a greek question mark in his JavaScript code.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -14,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 138,
+    "id": 146,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 29,
-      "advice": "As you get older, learn never to trust a fart."
+      "id": 208,
+      "advice": "Play is the true mother of invention."
     }
   },
   "health": {
