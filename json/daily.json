@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T16:36:34.193Z",
+  "generatedAt": "2026-12-08T16:10:20.193Z",
   "quote": null,
   "joke": {
     "error": false,
     "category": "Programming",
     "type": "twopart",
-    "setup": "How did you make your friend rage?",
-    "delivery": "I implemented a greek question mark in his JavaScript code.",
+    "setup": "How many programmers does it take to screw in a light bulb?",
+    "delivery": "None. It's a hardware problem.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 146,
+    "id": 1,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 208,
-      "advice": "Play is the true mother of invention."
+      "id": 112,
+      "advice": "It's not about who likes you, it's about who you like."
     }
   },
   "health": {
