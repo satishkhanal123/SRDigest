@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T16:10:20.193Z",
+  "generatedAt": "2026-12-09T18:39:43.438Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Programming",
+    "category": "Misc",
     "type": "twopart",
-    "setup": "How many programmers does it take to screw in a light bulb?",
-    "delivery": "None. It's a hardware problem.",
+    "setup": "What's the difference between an in-law and an outlaw?",
+    "delivery": "An outlaw is wanted.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 1,
+    "id": 91,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 112,
-      "advice": "It's not about who likes you, it's about who you like."
+      "id": 31,
+      "advice": "Never let your Mother cut your hair."
     }
   },
   "health": {
