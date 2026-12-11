@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T20:31:51.676Z",
+  "generatedAt": "2026-12-11T21:40:12.886Z",
   "quote": null,
   "joke": {
     "error": false,
     "category": "Programming",
     "type": "twopart",
-    "setup": "Why are modern programming languages so materialistic?",
-    "delivery": "Because they are object-oriented.",
+    "setup": "What do you call a group of 8 Hobbits?",
+    "delivery": "A Hobbyte.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 21,
+    "id": 29,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 145,
-      "advice": "Always the burrito."
+      "id": 192,
+      "advice": "Don't take it personally."
     }
   },
   "health": {
