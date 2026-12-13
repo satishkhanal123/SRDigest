@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T20:22:00.310Z",
+  "generatedAt": "2026-12-13T19:41:10.840Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Christmas",
+    "category": "Pun",
     "type": "twopart",
-    "setup": "Why did Santa's helper see the doctor?",
-    "delivery": "Because he had a low \"elf\" esteem!",
+    "setup": "I stayed up all night wondering where the sun went.",
+    "delivery": "Then it dawned on me.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 242,
     "safe": true,
+    "id": 286,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 162,
-      "advice": "Stop using the term \"busy\" as an excuse."
+      "id": 178,
+      "advice": "It always seems impossible, until it's done."
     }
   },
   "health": {
