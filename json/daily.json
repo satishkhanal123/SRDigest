@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T19:41:10.840Z",
+  "generatedAt": "2026-12-14T21:55:58.434Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Pun",
+    "category": "Christmas",
     "type": "twopart",
-    "setup": "I stayed up all night wondering where the sun went.",
-    "delivery": "Then it dawned on me.",
+    "setup": "What says Oh Oh Oh?",
+    "delivery": "Santa walking backwards!",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
+    "id": 244,
     "safe": true,
-    "id": 286,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 178,
-      "advice": "It always seems impossible, until it's done."
+      "id": 9,
+      "advice": "True happiness always resides in the quest."
     }
   },
   "health": {
