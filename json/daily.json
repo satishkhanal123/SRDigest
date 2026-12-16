@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T21:55:58.434Z",
+  "generatedAt": "2026-12-16T00:53:42.837Z",
   "quote": null,
   "joke": {
     "error": false,
     "category": "Christmas",
     "type": "twopart",
-    "setup": "What says Oh Oh Oh?",
-    "delivery": "Santa walking backwards!",
+    "setup": "What's Santa's favourite type of music?",
+    "delivery": "Wrap!",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 244,
+    "id": 246,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 9,
-      "advice": "True happiness always resides in the quest."
+      "id": 219,
+      "advice": "Try buying a coffee for the creator of a free public API, now and then."
     }
   },
   "health": {
