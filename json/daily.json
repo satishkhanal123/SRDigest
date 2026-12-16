@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T00:53:42.837Z",
+  "generatedAt": "2026-12-16T15:45:34.608Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Christmas",
+    "category": "Misc",
     "type": "twopart",
-    "setup": "What's Santa's favourite type of music?",
-    "delivery": "Wrap!",
+    "setup": "Mom asked me where I'm taking her to go out to eat for mother's day.",
+    "delivery": "I told her, \"We already have food in the house\".",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 246,
+    "id": 87,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 219,
-      "advice": "Try buying a coffee for the creator of a free public API, now and then."
+      "id": 93,
+      "advice": "The higher up you are in a company, the more likely it is that your boss is a psychopath."
     }
   },
   "health": {
