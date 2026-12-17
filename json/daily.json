@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T15:45:34.608Z",
+  "generatedAt": "2026-12-17T11:25:15.851Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Misc",
+    "category": "Pun",
     "type": "twopart",
-    "setup": "Mom asked me where I'm taking her to go out to eat for mother's day.",
-    "delivery": "I told her, \"We already have food in the house\".",
+    "setup": "You see, mountains aren't just funny.",
+    "delivery": "They are hill areas.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 87,
     "safe": true,
+    "id": 269,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 93,
-      "advice": "The higher up you are in a company, the more likely it is that your boss is a psychopath."
+      "id": 220,
+      "advice": "Most things are not as bad as you think they are."
     }
   },
   "health": {
