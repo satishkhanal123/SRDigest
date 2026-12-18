@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T11:25:15.851Z",
+  "generatedAt": "2026-12-18T10:55:07.241Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Pun",
+    "category": "Christmas",
     "type": "twopart",
-    "setup": "You see, mountains aren't just funny.",
-    "delivery": "They are hill areas.",
+    "setup": "Why does Santa have three gardens?",
+    "delivery": "So he can 'ho ho ho'!",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
+    "id": 241,
     "safe": true,
-    "id": 269,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 220,
-      "advice": "Most things are not as bad as you think they are."
+      "id": 73,
+      "advice": "Eat food. Not too much, mostly plants."
     }
   },
   "health": {
