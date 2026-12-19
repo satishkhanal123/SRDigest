@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T10:55:07.241Z",
+  "generatedAt": "2026-12-19T10:26:38.387Z",
   "quote": null,
   "joke": {
     "error": false,
     "category": "Christmas",
     "type": "twopart",
-    "setup": "Why does Santa have three gardens?",
-    "delivery": "So he can 'ho ho ho'!",
+    "setup": "Whats the Grinchs least favorite band?",
+    "delivery": "The Who.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 241,
     "safe": true,
+    "id": 292,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 73,
-      "advice": "Eat food. Not too much, mostly plants."
+      "id": 140,
+      "advice": "If your hair is thinning, try dying your hair a similar tone to your scalp."
     }
   },
   "health": {
