@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T10:26:38.387Z",
+  "generatedAt": "2026-12-20T10:33:11.684Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Christmas",
+    "category": "Pun",
     "type": "twopart",
-    "setup": "Whats the Grinchs least favorite band?",
-    "delivery": "The Who.",
+    "setup": "I just got fired from my job at the keyboard factory.",
+    "delivery": "They told me I wasn't putting in enough shifts.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -16,13 +16,13 @@
       "explicit": false
     },
     "safe": true,
-    "id": 292,
+    "id": 301,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 140,
-      "advice": "If your hair is thinning, try dying your hair a similar tone to your scalp."
+      "id": 131,
+      "advice": "YOLO"
     }
   },
   "health": {
