@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T10:33:11.684Z",
+  "generatedAt": "2026-12-21T12:33:01.537Z",
   "quote": null,
   "joke": {
     "error": false,
     "category": "Pun",
     "type": "twopart",
-    "setup": "I just got fired from my job at the keyboard factory.",
-    "delivery": "They told me I wasn't putting in enough shifts.",
+    "setup": "What time did the man go to the dentist?",
+    "delivery": "Tooth hurt-y.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
+    "id": 124,
     "safe": true,
-    "id": 301,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 131,
-      "advice": "YOLO"
+      "id": 58,
+      "advice": "Don't give a speech. Put on a show."
     }
   },
   "health": {
