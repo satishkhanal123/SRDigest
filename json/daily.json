@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-22T12:22:54.393Z",
+  "generatedAt": "2026-12-23T11:58:21.859Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Pun",
-    "type": "twopart",
-    "setup": "Why did the Romanian stop reading?",
-    "delivery": "They wanted to give the Bucharest.",
+    "category": "Programming",
+    "type": "single",
+    "joke": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +14,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 85,
     "safe": true,
+    "id": 300,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 153,
-      "advice": "Try using an old idea."
+      "id": 171,
+      "advice": "If you've nothing nice to say, say nothing."
     }
   },
   "health": {
