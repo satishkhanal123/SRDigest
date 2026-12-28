@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-27T11:33:34.044Z",
+  "generatedAt": "2026-12-28T13:51:53.610Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Programming",
-    "type": "single",
-    "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+    "category": "Christmas",
+    "type": "twopart",
+    "setup": "Why did Santa's helper see the doctor?",
+    "delivery": "Because he had a low \"elf\" esteem!",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -14,14 +15,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 43,
+    "id": 242,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 208,
-      "advice": "Play is the true mother of invention."
+      "id": 11,
+      "advice": "Avoid mixing Ginger Nuts with other biscuits, they contaminate. Keep separated."
     }
   },
   "health": {
