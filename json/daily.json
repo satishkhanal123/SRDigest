@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-29T13:15:58.982Z",
+  "generatedAt": "2026-12-30T12:30:32.810Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Misc",
-    "type": "twopart",
-    "setup": "What's the difference between a hot potato and a flying pig?",
-    "delivery": "One's a heated yam, the other's a yeeted ham.",
+    "category": "Programming",
+    "type": "single",
+    "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,14 +14,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 140,
+    "id": 43,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 106,
-      "advice": "A problem shared is a problem halved."
+      "id": 83,
+      "advice": "Put a piece of kitchen roll in with your bag of leaves to make them last longer."
     }
   },
   "health": {
