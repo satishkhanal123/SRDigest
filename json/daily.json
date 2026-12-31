@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T12:30:32.810Z",
+  "generatedAt": "2026-12-31T12:51:13.812Z",
   "quote": null,
   "joke": {
     "error": false,
     "category": "Programming",
     "type": "single",
-    "joke": "How do you tell HTML from HTML5?\n- Try it out in Internet Explorer\n- Did it work?\n- No?\n- It's HTML5.",
+    "joke": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -14,14 +14,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 43,
+    "id": 50,
     "safe": true,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 83,
-      "advice": "Put a piece of kitchen roll in with your bag of leaves to make them last longer."
+      "id": 143,
+      "advice": "When painting a room, preparation is key. The actual painting should account for about 40% of the work."
     }
   },
   "health": {
