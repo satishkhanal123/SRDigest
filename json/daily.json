@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T12:51:13.812Z",
+  "generatedAt": "2027-01-01T13:22:32.384Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Programming",
+    "category": "Misc",
     "type": "single",
-    "joke": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+    "joke": "A perfectionist walked into a bar... apparently, the bar was not set high enough.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -14,14 +14,14 @@
       "sexist": false,
       "explicit": false
     },
-    "id": 50,
     "safe": true,
+    "id": 287,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 143,
-      "advice": "When painting a room, preparation is key. The actual painting should account for about 40% of the work."
+      "id": 140,
+      "advice": "If your hair is thinning, try dying your hair a similar tone to your scalp."
     }
   },
   "health": {
