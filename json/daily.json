@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2027-01-01T13:22:32.384Z",
+  "generatedAt": "2027-01-02T11:55:36.808Z",
   "quote": null,
   "joke": {
     "error": false,
-    "category": "Misc",
-    "type": "single",
-    "joke": "A perfectionist walked into a bar... apparently, the bar was not set high enough.",
+    "category": "Pun",
+    "type": "twopart",
+    "setup": "What do you call a caveman's fart?",
+    "delivery": "A blast from the past.",
     "flags": {
       "nsfw": false,
       "religious": false,
@@ -15,13 +16,13 @@
       "explicit": false
     },
     "safe": true,
-    "id": 287,
+    "id": 316,
     "lang": "en"
   },
   "advice": {
     "slip": {
-      "id": 140,
-      "advice": "If your hair is thinning, try dying your hair a similar tone to your scalp."
+      "id": 132,
+      "advice": "Repeat people's names when you meet them."
     }
   },
   "health": {
